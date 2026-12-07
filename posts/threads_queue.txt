@@ -278,3 +278,31 @@ Or is it mostly footage of other people's bad driving?
 === 56 ===
 Ad. Gift for a driver: What Car?'s best compact jump starter, the Clarke JSM1200, covers petrol engines up to 5.5 litres and diesels up to 3.0, and charges over USB-C. RRP £83.76.
 Guide: https://homo1006.github.io/#winter-driving
+
+=== 57 ===
+Ad. A smart bulb switched off in the app still draws a little power. Selectra says the GB cap is 0.5W, up to about £1.14 a year per bulb. Philips quotes about 0.10W for a Hue A60.
+Guide: https://homo1006.github.io/#smart-lights
+
+=== 58 ===
+Smart bulbs: worth it, or just a fancy way to turn a light off?
+What do you actually use yours for?
+
+=== 59 ===
+Ad. Twinkly Strings map your tree with your phone's camera so the effects follow its shape. TechRadar's review listed the 250 RGB set at £119.99.
+Guide: https://homo1006.github.io/#smart-lights
+
+=== 60 ===
+Ad. Nanoleaf's 300-LED Matter string lights were listed at £89.99 by TechRadar. Full smart control needs a Matter smart home device, so check you have one.
+Guide: https://homo1006.github.io/#smart-lights
+
+=== 61 ===
+Ad. Gift for grandparents: a Wi-Fi photo frame the family can send photos to from a phone. Check for a subscription, and get one with an SD or USB slot if their Wi-Fi is patchy.
+Guide: https://homo1006.github.io/#tech-gifts
+
+=== 62 ===
+Tree lights: warm white only, or full colour that changes?
+This seems to split every household.
+
+=== 63 ===
+Ad. Lots of smart bulbs? Which? warns Wi-Fi bulbs might clog your network. Hub bulbs like Philips Hue use Zigbee through a separate bridge instead.
+Guide: https://homo1006.github.io/#smart-lights
