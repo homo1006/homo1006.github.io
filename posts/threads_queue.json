@@ -226,5 +226,47 @@
     "post_date": "2026-12-19",
     "text": "Ad. Lots of smart bulbs? Which? warns Wi-Fi bulbs might clog your network. Hub bulbs like Philips Hue use Zigbee through a separate bridge instead.\nGuide: https://homo1006.github.io/#smart-lights",
     "status": "queued"
+  },
+  {
+    "id": "th-64",
+    "post_date": "2026-12-20",
+    "text": "Ad. New guide for Christmas Day: rechargeable AA batteries, smart chargers, and the 3,000W limit Which? gives for one wall socket.\nGuide: https://homo1006.github.io/#christmas-power",
+    "status": "queued"
+  },
+  {
+    "id": "th-65",
+    "post_date": "2026-12-21",
+    "text": "Ad. A kettle is around 3,000W, Which? says. That's the whole limit for one wall socket, so it shouldn't share an extension lead with anything.\nGuide: https://homo1006.github.io/#christmas-power",
+    "status": "queued"
+  },
+  {
+    "id": "th-66",
+    "post_date": "2026-12-22",
+    "text": "What's your household's worst extension lead setup?\nAdaptor into a lead into another lead counts.",
+    "status": "queued"
+  },
+  {
+    "id": "th-67",
+    "post_date": "2026-12-23",
+    "text": "Ad. Battery chargers: Which? says smart (delta-V) chargers are usually the best choice. Cheaper basic ones won't stop when the batteries are full.\nGuide: https://homo1006.github.io/#christmas-power",
+    "status": "queued"
+  },
+  {
+    "id": "th-68",
+    "post_date": "2026-12-24",
+    "text": "Never plug one extension lead into another. Which? says fire safety experts prefer a single lead to block adaptors, and unfused plastic block adaptors are best avoided.",
+    "status": "queued"
+  },
+  {
+    "id": "th-69",
+    "post_date": "2026-12-25",
+    "text": "Christmas morning question: rechargeable batteries, or a big pack of disposables in the drawer?\nWhich side is your house on?",
+    "status": "queued"
+  },
+  {
+    "id": "th-70",
+    "post_date": "2026-12-26",
+    "text": "Ad. Rechargeables lose charge sitting in a drawer, Which? says. For presents, look for packs sold as pre-charged or ready to use. Which? lists Ikea Ladda AA 2,450mAh at £8 for four.\nGuide: https://homo1006.github.io/#christmas-power",
+    "status": "queued"
   }
 ]
