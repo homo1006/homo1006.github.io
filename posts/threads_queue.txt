@@ -308,11 +308,11 @@ Ad. Lots of smart bulbs? Which? warns Wi-Fi bulbs might clog your network. Hub b
 Guide: https://homo1006.github.io/#smart-lights
 
 === 64 ===
-Ad. New guide for Christmas Day: rechargeable AA batteries, smart chargers, and the 3,000W limit Which? gives for one wall socket.
+Ad. New Christmas Day guide: rechargeable AA batteries, smart chargers, and how to check the maximum load marked on your extension lead. Some leads and reels are rated below 13A.
 Guide: https://homo1006.github.io/#christmas-power
 
 === 65 ===
-Ad. A kettle is around 3,000W, Which? says. That's the whole limit for one wall socket, so it shouldn't share an extension lead with anything.
+Ad. Add up what you plug in and stay within the maximum load marked on your lead or reel. Some are rated below 13A. Plug high-power appliances such as kettles directly into a wall socket where practical.
 Guide: https://homo1006.github.io/#christmas-power
 
 === 66 ===
