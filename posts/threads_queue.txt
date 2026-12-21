@@ -333,3 +333,30 @@ Which side is your house on?
 === 70 ===
 Ad. Rechargeables lose charge sitting in a drawer, Which? says. For presents, look for packs sold as pre-charged or ready to use. Which? lists Ikea Ladda AA 2,450mAh at £8 for four.
 Guide: https://homo1006.github.io/#christmas-power
+
+=== 71 ===
+Ad. Ofgem's cap rises 26% for a typical dual fuel household on 1 January. Electricity goes to 32.69p per kWh. A 2kW heater is about 65p an hour at full power. An energy-monitoring smart plug shows the real hours.
+Guide: https://homo1006.github.io/#smart-plugs
+
+=== 72 ===
+Ad. Fitness tracker water ratings: Which? says IP67 or IP68 at least, 5 ATM to swim in shallow water, 10 ATM for deeper. And skip the sauna, water resistance fades.
+Guide: https://homo1006.github.io/#fitness-tech
+
+=== 73 ===
+Smart scales weigh well but guess body fat. Which? found the worst one 11.6 percentage points out against a lab scan. Good for trends, not for one reading.
+
+=== 74 ===
+Ad. New guide: fitness trackers and smart scales. Budget, GPS, water ratings, app subscriptions, and who shouldn't use a body fat scale.
+Guide: https://homo1006.github.io/#fitness-tech
+
+=== 75 ===
+What's the one appliance you're dreading the January bill for?
+Heater, dryer, dehumidifier, gaming PC?
+
+=== 76 ===
+Bought a fitness tracker for the new year? What made you pick that one?
+Battery, price, GPS, the brand your friends use?
+
+=== 77 ===
+Ad. Before paying for a tracker app: most fitness apps are free, Which? says. Google Health Premium is £7.99 a month, so £95.88 a year.
+Guide: https://homo1006.github.io/#fitness-tech
