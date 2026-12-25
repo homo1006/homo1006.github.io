@@ -272,7 +272,7 @@
   {
     "id": "th-71",
     "post_date": "2026-12-27",
-    "text": "Ad. Ofgem's cap rises 26% for a typical dual fuel household on 1 January. Electricity goes to 32.69p per kWh. A 2kW heater is about 65p an hour at full power. An energy-monitoring smart plug shows the real hours.\nGuide: https://homo1006.github.io/#smart-plugs",
+    "text": "Ad. A 2kW heater at full power for one hour uses 2kWh. At Ofgem's Jan–Mar 2027 average electricity rate for Direct Debit default tariffs (32.69p/kWh), that's about 65p for usage only. Check your bill; actual rates and runtime vary. Follow your heater's manual and don't leave it unattended.\nGuide: https://homo1006.github.io/#smart-plugs",
     "status": "queued"
   },
   {
